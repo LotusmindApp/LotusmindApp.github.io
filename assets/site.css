@@ -326,6 +326,20 @@ h2 span {
   gap: 1.4rem;
 }
 
+.hero__testing-note {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+  color: #806f75;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.hero__testing-note span {
+  color: var(--pink-deep);
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
