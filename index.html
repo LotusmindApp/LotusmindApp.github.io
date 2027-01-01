@@ -14,6 +14,21 @@
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6.5a7.5 7.5 0 1 1 17-3Z"/><path d="M8 11h8M8 14h5"/></symbol>
+      <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.8 4.8 0 0 1 8.8-2.6 4.8 4.8 0 0 1 8.8 2.6Z"/></symbol>
+      <symbol id="icon-face-happy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.2 2 3.5 2 3.5-2 3.5-2"/><path d="M9 9h.01M15 9h.01"/></symbol>
+      <symbol id="icon-face-neutral" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 15h6"/><path d="M9 9h.01M15 9h.01"/></symbol>
+      <symbol id="icon-face-sad" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 16s1.2-2 3.5-2 3.5 2 3.5 2"/><path d="M9 9h.01M15 9h.01"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 7v14M12 7C9 4.5 5.5 4 3 5v14c2.5-1 6-.5 9 2M12 7c3-2.5 6.5-3 9-2v14c-2.5-1-6-.5-9 2"/></symbol>
+      <symbol id="icon-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.2 14.5A7 7 0 1 1 15.8 14.5c-1 .8-1.3 1.7-1.4 2.5h-4.8c-.1-.8-.4-1.7-1.4-2.5Z"/></symbol>
+      <symbol id="icon-cup" viewBox="0 0 24 24"><path d="M5 8h12v7a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8ZM17 10h2a2 2 0 0 1 0 4h-2M3 22h17M9 4c-1-1 1-2 0-3M14 4c-1-1 1-2 0-3"/></symbol>
+      <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+      <symbol id="icon-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></symbol>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="top-note">
       <span class="top-note__sparkle" aria-hidden="true">✦</span>
@@ -26,7 +41,7 @@
         <span>lotus<span>mind</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
-        <span>Menu</span><span class="menu-toggle__icon" aria-hidden="true">☰</span>
+        <span>Menu</span><svg class="menu-toggle__icon icon" aria-hidden="true"><use href="#icon-menu"/></svg>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#toolkit">The toolkit</a>
@@ -68,7 +83,7 @@
             >
           </figure>
           <div class="float-card float-card--note">
-            <span class="float-card__icon" aria-hidden="true">🌷</span>
+            <svg class="icon float-card__icon" aria-hidden="true"><use href="#icon-heart"/></svg>
             <span><strong>tiny reminder</strong><br>One thing at a time.</span>
           </div>
           <div class="float-card float-card--sticker">
@@ -94,7 +109,7 @@
         <div class="feature-grid">
           <article class="feature-card feature-card--lemon reveal">
             <div class="feature-card__top">
-              <span class="feature-icon" aria-hidden="true">⏱</span>
+              <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#icon-clock"/></svg></span>
               <span class="feature-label">find your focus</span>
             </div>
             <div class="focus-preview" aria-hidden="true">
@@ -106,7 +121,7 @@
           </article>
           <article class="feature-card feature-card--lilac reveal reveal--late">
             <div class="feature-card__top">
-              <span class="feature-icon" aria-hidden="true">🧠</span>
+              <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#icon-message"/></svg></span>
               <span class="feature-label">ask away</span>
             </div>
             <div class="note-preview" aria-hidden="true">
@@ -121,23 +136,27 @@
           </article>
           <article class="feature-card feature-card--mint reveal">
             <div class="feature-card__top">
-              <span class="feature-icon" aria-hidden="true">🃏</span>
+              <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#icon-layers"/></svg></span>
               <span class="feature-label">learn by doing</span>
             </div>
             <div class="cards-preview" aria-hidden="true">
               <span class="cards-preview__card cards-preview__card--back">remember</span>
-              <span class="cards-preview__card cards-preview__card--front">✨<small>flip & learn</small></span>
+              <span class="cards-preview__card cards-preview__card--front"><svg class="icon"><use href="#icon-layers"/></svg><small>flip & learn</small></span>
             </div>
             <h3>Make it stick</h3>
             <p>Turn study time into active recall with your own flashcard decks and quick interactive quizzes.</p>
           </article>
           <article class="feature-card feature-card--peach reveal reveal--late">
             <div class="feature-card__top">
-              <span class="feature-icon" aria-hidden="true">💗</span>
+              <span class="feature-icon" aria-hidden="true"><svg class="icon"><use href="#icon-heart"/></svg></span>
               <span class="feature-label">check in with you</span>
             </div>
             <div class="mood-preview" aria-hidden="true">
-              <span>☀️</span><span>🌤️</span><span class="mood-preview__active">🌱</span><span>☁️</span><span>🌧️</span>
+              <svg class="icon mood-icon"><use href="#icon-face-happy"/></svg>
+              <svg class="icon mood-icon"><use href="#icon-face-happy"/></svg>
+              <svg class="icon mood-icon mood-preview__active"><use href="#icon-face-neutral"/></svg>
+              <svg class="icon mood-icon"><use href="#icon-face-sad"/></svg>
+              <svg class="icon mood-icon"><use href="#icon-face-sad"/></svg>
               <small>every feeling gets a little room</small>
             </div>
             <h3>Feelings belong here</h3>
@@ -148,7 +167,6 @@
 
       <section class="steps section-wrap" id="how-it-works">
         <div class="steps__intro reveal">
-          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> No perfect plan required</p>
           <h2>Start small.<br><span>Find your flow.</span></h2>
           <p>LotusMind is here for the real-life study days: the focused bits, the wobbly bits, and all the little wins in between.</p>
           <a class="text-link text-link--dark" href="#wellbeing">And yes, breaks are productive too <span aria-hidden="true">→</span></a>
@@ -156,17 +174,17 @@
         <div class="step-list">
           <article class="step-item reveal">
             <span class="step-number">01</span>
-            <span class="step-emoji" aria-hidden="true">📚</span>
+            <span class="step-emoji" aria-hidden="true"><svg class="icon"><use href="#icon-book"/></svg></span>
             <div><h3>Bring what you're learning</h3><p>Start with a topic, a question, or notes you want to understand better.</p></div>
           </article>
           <article class="step-item reveal reveal--late">
             <span class="step-number">02</span>
-            <span class="step-emoji" aria-hidden="true">✨</span>
+            <span class="step-emoji" aria-hidden="true"><svg class="icon"><use href="#icon-bulb"/></svg></span>
             <div><h3>Make practice yours</h3><p>Explore explanations, quiz yourself, or build a deck that fits your brain.</p></div>
           </article>
           <article class="step-item reveal">
             <span class="step-number">03</span>
-            <span class="step-emoji" aria-hidden="true">🍵</span>
+            <span class="step-emoji" aria-hidden="true"><svg class="icon"><use href="#icon-cup"/></svg></span>
             <div><h3>Pause, breathe, carry on</h3><p>Take a proper break and check in with how you're feeling. No guilt, just care.</p></div>
           </article>
         </div>
@@ -175,7 +193,7 @@
       <section class="wellbeing" id="wellbeing">
         <div class="wellbeing__inner section-wrap">
           <div class="wellbeing__art reveal">
-            <div class="wellbeing-sun" aria-hidden="true">☀</div>
+            <div class="wellbeing-sun" aria-hidden="true"><svg class="icon"><use href="#icon-sun"/></svg></div>
             <div class="wellbeing-note">
               <span class="wellbeing-note__top">A NOTE TO SELF</span>
               <span class="wellbeing-note__line">I can take this</span>
@@ -197,18 +215,17 @@
 
       <section class="team section-wrap" id="team">
         <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> A little about us</p>
           <h2>Made with care,<br><span>for the curious.</span></h2>
           <p>A student-first idea, built by a small team who believe learning should leave room to bloom.</p>
         </div>
         <div class="team-grid">
           <article class="team-card team-card--pink reveal">
-            <div class="team-card__avatar team-card__avatar--flower" aria-hidden="true">🌸</div>
+            <div class="team-card__avatar team-card__avatar--flower" aria-hidden="true"><svg class="icon"><use href="#icon-person"/></svg></div>
             <div><p class="team-card__role">Founder</p><h3>Pranjal Sharma</h3></div>
             <span class="team-card__doodle" aria-hidden="true">✿</span>
           </article>
           <article class="team-card team-card--green reveal reveal--late">
-            <div class="team-card__avatar team-card__avatar--leaf" aria-hidden="true">🌿</div>
+            <div class="team-card__avatar team-card__avatar--leaf" aria-hidden="true"><svg class="icon"><use href="#icon-person"/></svg></div>
             <div><p class="team-card__role">Lead engineer</p><h3>Anuroop V J</h3></div>
             <span class="team-card__doodle" aria-hidden="true">✦</span>
           </article>

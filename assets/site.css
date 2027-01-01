@@ -76,6 +76,23 @@ button {
   color: var(--ink);
 }
 
+.icon-library {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
 .skip-link {
   position: absolute;
   z-index: 20;
@@ -451,7 +468,9 @@ h2 span {
 }
 
 .float-card__icon {
-  font-size: 1.6rem;
+  flex: 0 0 auto;
+  color: var(--pink-deep);
+  font-size: 1.25rem;
 }
 
 .float-card--sticker {
@@ -733,6 +752,11 @@ h2 {
   font-size: 1.3rem;
 }
 
+.cards-preview__card--front .icon {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
 .cards-preview__card--front small {
   margin-top: 0.15rem;
   color: #5f765f;
@@ -748,22 +772,22 @@ h2 {
   padding-inline: 0.2rem;
 }
 
-.mood-preview > span {
+.mood-preview .mood-icon {
   display: grid;
   width: 32px;
   height: 32px;
   place-items: center;
+  padding: 4px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.55);
-  font-size: 0.96rem;
   transition: transform 180ms ease;
 }
 
-.mood-preview > span:hover {
+.mood-preview .mood-icon:hover {
   transform: translateY(-4px) rotate(-8deg);
 }
 
-.mood-preview > .mood-preview__active {
+.mood-preview .mood-preview__active {
   outline: 2px solid #d7836b;
   outline-offset: 2px;
 }
@@ -1042,6 +1066,11 @@ h2 {
   border-radius: 50%;
   background: #fff7f2;
   font-size: 1.9rem;
+}
+
+.team-card__avatar .icon {
+  width: 1.8rem;
+  height: 1.8rem;
 }
 
 .team-card__avatar--leaf {
